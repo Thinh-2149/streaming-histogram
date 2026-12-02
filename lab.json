@@ -1,0 +1,11 @@
+{
+  "slug": "streaming-histogram",
+  "title": "Streaming Histogram Counter",
+  "columns": [
+    "Clock",
+    "Sample",
+    "Valid",
+    "Bin 2"
+  ],
+  "sampleCount": 4
+}
